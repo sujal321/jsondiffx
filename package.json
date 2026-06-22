@@ -1,0 +1,39 @@
+{
+  "name": "jsondiffx",
+  "version": "0.1.0",
+  "description": "A fast CLI for diffing, patching, and merging JSON files (RFC 6902).",
+  "type": "module",
+  "bin": {
+    "jsondiffx": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "test": "node --test --import tsx tests/*.test.ts",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "json",
+    "diff",
+    "patch",
+    "json-patch",
+    "rfc6902",
+    "cli",
+    "merge"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "tsx": "^4.22.4",
+    "typescript": "^5.9.3"
+  }
+}
